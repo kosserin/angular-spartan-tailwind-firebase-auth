@@ -1,0 +1,89 @@
+<main class="w-full bg-background min-h-screen flex flex-col lg:flex-row">
+  <section class="hidden lg:block bg-gray-800 flex-1"></section>
+  <section class="flex-1 flex justify-center items-center">
+    <div class="w-full max-w-sm mx-4" hlmCard>
+      <div hlmCardHeader>
+        <h3 hlmCardTitle>
+          @if (isSignUp()) { Sign up to your account } @else { Login to your account }
+        </h3>
+        <p class="xd-foreground" hlmCardDescription>
+          @if (isSignUp()) { Enter your email below to sign up to your account } @else { Enter your
+          email below to login to your account }
+        </p>
+
+        <div hlmCardAction>
+          <button
+            [disabled]="isLoading()"
+            hlmBtn
+            variant="link"
+            class="cursor-pointer"
+            (click)="isSignUp.set(!isSignUp())"
+          >
+            @if (isSignUp()) { Login } @else { Sign Up }
+          </button>
+        </div>
+      </div>
+
+      <div hlmCardContent>
+        <form [formGroup]="form" (ngSubmit)="isSignUp() ? signUp() : signIn()">
+          <div class="flex flex-col gap-6">
+            <div class="grid gap-2">
+              <label hlmLabel for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="m@example.com"
+                formControlName="email"
+                required
+                [class.border-red-500]="form.get('email')?.invalid && form.get('email')?.touched"
+                hlmInput
+              />
+            </div>
+
+            <div class="grid gap-2">
+              <div class="flex items-center">
+                <label hlmLabel for="password">Password</label>
+                <a
+                  href="#"
+                  class="ml-auto inline-block text-sm underline-offset-4 hover:underline"
+                  [class.opacity-50]="isLoading()"
+                  [class.pointer-events-none]="isLoading()"
+                >
+                  Forgot your password?
+                </a>
+              </div>
+              <input
+                type="password"
+                id="password"
+                hlmInput
+                formControlName="password"
+                [class.border-red-500]="
+                  form.get('password')?.invalid && form.get('password')?.touched
+                "
+              />
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div hlmCardFooter class="flex-col gap-2">
+        <button
+          [disabled]="isLoading()"
+          hlmBtn
+          type="submit"
+          class="w-full"
+          (click)="isSignUp() ? signUp() : signIn()"
+        >
+          @if (isLoading()) {
+          <ng-icon class="animate-[spin_2s_linear_infinite]" hlm size="sm" name="lucideLoader" />
+          } @else {
+          <span> @if (isSignUp()) { Sign Up } @else { Login } </span>
+          }
+        </button>
+        <button [disabled]="isLoading()" hlmBtn variant="outline" class="w-full">
+          @if (isSignUp()) { Sign Up with Google } @else { Login with Google }
+        </button>
+      </div>
+    </div>
+  </section>
+</main>

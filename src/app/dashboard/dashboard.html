@@ -1,0 +1,80 @@
+<div class="bg-background w-full min-h-screen">
+  <header class="bg-background text-foreground px-10 py-4">
+    <div class="flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Dashboard</h1>
+      <div class="flex items-center gap-4">
+        <button class="text-background bg-foreground" (click)="toggleTheme()" brnToggle hlm>
+          <ng-icon hlm size="sm" name="lucideSun" />
+        </button>
+        <button (click)="signOut()">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="m-8 text-foreground">
+    <h2 class="text-2xl font-bold mb-4">Alerts from our custom library</h2>
+    <lib-alert type="success" title="Success!">
+      This is a success alert from our custom library.
+    </lib-alert>
+  </section>
+
+  <div class="m-8 flex flex-col gap-4 max-w-sm" hlmAccordion type="multiple">
+    <div
+      class="bg-[var(--custom)] text-[var(--custom-foreground)] px-4 rounded-lg"
+      hlmAccordionItem
+      [isOpened]="true"
+    >
+      <button hlmAccordionTrigger class="hover:no-underline h-10">
+        Product Information
+        <ng-icon name="lucideChevronDown" hlm hlmAccIcon />
+      </button>
+      <hlm-accordion-content>
+        <p class="pt-4">
+          Our flagship product combines cutting-edge technology with sleek design. Built with
+          premium materials, it offers unparalleled performance and reliability.
+        </p>
+
+        <p>
+          Key features include advanced processing capabilities, and an intuitive user interface
+          designed for both beginners and experts.
+        </p>
+      </hlm-accordion-content>
+    </div>
+
+    <div class="bg-gray-100 dark:bg-gray-400 px-4 rounded-lg" hlmAccordionItem>
+      <button hlmAccordionTrigger class="no-underline hover:no-underline">
+        Shipping Details
+        <ng-icon name="lucideBean" hlm hlmAccIcon />
+      </button>
+      <hlm-accordion-content>
+        <p>
+          We offer worldwide shipping through trusted courier partners. Standard delivery takes 3-5
+          business days, while express shipping ensures delivery within 1-2 business days.
+        </p>
+
+        <p>
+          All orders are carefully packaged and fully insured. Track your shipment in real-time
+          through our dedicated tracking portal.
+        </p>
+      </hlm-accordion-content>
+    </div>
+
+    <div class="bg-gray-100 dark:bg-gray-400 px-4 rounded-lg" hlmAccordionItem>
+      <button hlmAccordionTrigger class="no-underline hover:no-underline">
+        Return Policy
+        <ng-icon name="lucideChevronDown" hlm hlmAccIcon />
+      </button>
+      <hlm-accordion-content>
+        <p>
+          We stand behind our products with a comprehensive 30-day return policy. If you're not
+          completely satisfied, simply return the item in its original condition.
+        </p>
+
+        <p>
+          Our hassle-free return process includes free return shipping and full refunds processed
+          within 48 hours of receiving the returned item.
+        </p>
+      </hlm-accordion-content>
+    </div>
+  </div>
+</div>

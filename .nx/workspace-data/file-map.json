@@ -1,0 +1,260 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.4.0",
+  "pathMappings": {
+    "my-lib": [
+      "./dist/my-lib"
+    ],
+    "@spartan-ng/helm/accordion": [
+      "./libs/ui/ui-accordion-helm/src/index.ts"
+    ],
+    "@spartan-ng/helm/icon": [
+      "./libs/ui/ui-icon-helm/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "projectFileMap": {
+      "vite-project": [
+        {
+          "file": ".cursor/rules/cursor.mdc",
+          "hash": "12053321777312474647"
+        },
+        {
+          "file": ".editorconfig",
+          "hash": "4165385352547808172"
+        },
+        {
+          "file": ".gitignore",
+          "hash": "18168400278403753650"
+        },
+        {
+          "file": ".postcssrc.json",
+          "hash": "586000404274074981"
+        },
+        {
+          "file": ".vscode/extensions.json",
+          "hash": "5331566439708925252"
+        },
+        {
+          "file": ".vscode/launch.json",
+          "hash": "17038929134016848735"
+        },
+        {
+          "file": ".vscode/tasks.json",
+          "hash": "5336636969995539451"
+        },
+        {
+          "file": "README.md",
+          "hash": "14103944989169485312"
+        },
+        {
+          "file": "angular.json",
+          "hash": "3331985465384703779"
+        },
+        {
+          "file": "bun.lock",
+          "hash": "1728207195546677445"
+        },
+        {
+          "file": "components.json",
+          "hash": "6059084043708386398"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/index.ts",
+          "hash": "17637945804020660147"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/lib/hlm-accordion-content.ts",
+          "hash": "4266786504365020394"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/lib/hlm-accordion-icon.ts",
+          "hash": "11373381162669480674"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/lib/hlm-accordion-item.ts",
+          "hash": "5340724824924317737"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/lib/hlm-accordion-trigger.ts",
+          "hash": "17038617437399292198"
+        },
+        {
+          "file": "libs/ui/ui-accordion-helm/src/lib/hlm-accordion.ts",
+          "hash": "6866671268730768109"
+        },
+        {
+          "file": "libs/ui/ui-icon-helm/src/index.ts",
+          "hash": "529064637437747754"
+        },
+        {
+          "file": "libs/ui/ui-icon-helm/src/lib/hlm-icon.token.ts",
+          "hash": "7365102722062103929"
+        },
+        {
+          "file": "libs/ui/ui-icon-helm/src/lib/hlm-icon.ts",
+          "hash": "11496068464699763599"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "10975228451550268447"
+        },
+        {
+          "file": "package.json",
+          "hash": "8091360309355657731",
+          "deps": [
+            "npm:@angular/build@20.2.0",
+            "npm:@angular/cli@20.2.0",
+            "npm:@angular/compiler-cli@20.2.1",
+            "npm:@spartan-ng/cli@0.0.1-alpha.501",
+            "npm:@types/express@5.0.3",
+            "npm:@types/jasmine@5.1.9",
+            "npm:@types/node@20.19.11",
+            "npm:jasmine-core@5.9.0",
+            "npm:karma@6.4.4",
+            "npm:karma-chrome-launcher@3.2.0",
+            "npm:karma-coverage@2.2.1",
+            "npm:karma-jasmine@5.1.0",
+            "npm:karma-jasmine-html-reporter@2.1.0",
+            "npm:ng-packagr@20.2.0",
+            "npm:tailwind-merge@2.6.0",
+            "npm:tailwindcss-animate@1.0.7",
+            "npm:typescript@5.9.2",
+            "npm:@angular/cdk@20.2.0",
+            "npm:@angular/common@20.2.1",
+            "npm:@angular/compiler@20.2.1",
+            "npm:@angular/core@20.2.1",
+            "npm:@angular/forms@20.2.1",
+            "npm:@angular/platform-browser@20.2.1",
+            "npm:@angular/platform-server@20.2.1",
+            "npm:@angular/router@20.2.1",
+            "npm:@angular/ssr@20.2.0",
+            "npm:@ng-icons/core@29.10.0",
+            "npm:@ng-icons/lucide@32.1.0",
+            "npm:@spartan-ng/brain@0.0.1-alpha.501",
+            "npm:@tailwindcss/postcss@4.1.12",
+            "npm:clsx@2.1.1",
+            "npm:express@5.1.0",
+            "npm:postcss@8.5.6",
+            "npm:rxjs@7.8.2",
+            "npm:tailwindcss@4.1.12",
+            "npm:tslib@2.8.1"
+          ]
+        },
+        {
+          "file": "public/favicon.ico",
+          "hash": "3988961587069885523"
+        },
+        {
+          "file": "src/app/app.config.server.ts",
+          "hash": "8147531562011437466"
+        },
+        {
+          "file": "src/app/app.config.ts",
+          "hash": "13620085865866719639"
+        },
+        {
+          "file": "src/app/app.html",
+          "hash": "12747231628975229497"
+        },
+        {
+          "file": "src/app/app.routes.server.ts",
+          "hash": "4507635750745431950"
+        },
+        {
+          "file": "src/app/app.routes.ts",
+          "hash": "12397496131277534773"
+        },
+        {
+          "file": "src/app/app.scss",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "src/app/app.spec.ts",
+          "hash": "7070301294944120459"
+        },
+        {
+          "file": "src/app/app.ts",
+          "hash": "18195506975052125133"
+        },
+        {
+          "file": "src/index.html",
+          "hash": "11326765381139708328"
+        },
+        {
+          "file": "src/main.server.ts",
+          "hash": "17902611827504992161"
+        },
+        {
+          "file": "src/main.ts",
+          "hash": "15944248449879998907"
+        },
+        {
+          "file": "src/server.ts",
+          "hash": "11976385732419850231"
+        },
+        {
+          "file": "src/styles.scss",
+          "hash": "11694054850329246851"
+        },
+        {
+          "file": "tsconfig.app.json",
+          "hash": "9329839324399059787"
+        },
+        {
+          "file": "tsconfig.json",
+          "hash": "14964661814839900588"
+        },
+        {
+          "file": "tsconfig.spec.json",
+          "hash": "647795770471502525"
+        }
+      ],
+      "my-lib": [
+        {
+          "file": "projects/my-lib/README.md",
+          "hash": "16113807268947000469"
+        },
+        {
+          "file": "projects/my-lib/ng-package.json",
+          "hash": "4824103846920445998"
+        },
+        {
+          "file": "projects/my-lib/package.json",
+          "hash": "4023083479711710935",
+          "deps": [
+            "npm:@angular/common@20.2.1",
+            "npm:@angular/core@20.2.1",
+            "npm:tslib@2.8.1"
+          ]
+        },
+        {
+          "file": "projects/my-lib/src/lib/my-lib.spec.ts",
+          "hash": "3366176157529430283"
+        },
+        {
+          "file": "projects/my-lib/src/lib/my-lib.ts",
+          "hash": "3596304547170474437"
+        },
+        {
+          "file": "projects/my-lib/src/public-api.ts",
+          "hash": "7731139057387979970"
+        },
+        {
+          "file": "projects/my-lib/tsconfig.lib.json",
+          "hash": "12278520725211347939"
+        },
+        {
+          "file": "projects/my-lib/tsconfig.lib.prod.json",
+          "hash": "17517552510542404852"
+        },
+        {
+          "file": "projects/my-lib/tsconfig.spec.json",
+          "hash": "12090582301966106790"
+        }
+      ]
+    },
+    "nonProjectFiles": []
+  }
+}
